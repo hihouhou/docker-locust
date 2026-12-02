@@ -9,7 +9,7 @@ FROM debian:latest
 
 LABEL org.opencontainers.image.authors="hihouhou < hihouhou@hihouhou.com >"
 
-ENV LOCUST_VERSION=2.47.0
+ENV LOCUST_VERSION=2.48.0
 
 # Create locust user
 RUN useradd -ms /bin/bash locust
